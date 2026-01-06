@@ -93,25 +93,25 @@ All checks must pass before merging.
 
 ## Development Workflow
 ### MVP checklist
-⬜ Clone the repo.
-⬜ Install UV and sync the project.
-⬜ Choose one (or more) news provider API.
-⬜ Use `.env` for all secrets/config
-⬜ Write a function that retrieves the top news of a selected topic.
-⬜ Add logging so runs are debuggable.
-⬜ Test the function.
-⬜ Improve the function to take a topic or list of topics and retrieve the related topics' news list.
-⬜ Write a function to send the list via email. Use **smtplib** or a helper library, such as **yagmail**. Remember NO variables in code nor the repo. All should be included in your **local .env**.
-⬜ Test the functionality.
+- ⬜ Clone the repo.
+- ⬜ Install UV and sync the project.
+- ⬜ Choose one (or more) news provider API.
+- ⬜ Use `.env` for all secrets/config
+- ⬜ Write a function that retrieves the top news of a selected topic.
+- ⬜ Add logging so runs are debuggable.
+- ⬜ Test the function.
+- ⬜ Improve the function to take a topic or list of topics and retrieve the related topics' news list.
+- ⬜ Write a function to send the list via email. Use **smtplib** or a helper library, such as **yagmail**. Remember NO variables in code nor the repo. All should be included in your **local .env**.
+- ⬜ Test the functionality.
 
 ### Advanced Features
-⬜ [Advanced] Setup a [Supabase](https://supabase.com/) account.
-⬜ [Advanced] Create a database in Supabase with at least these fields: an article identifier (like canonical URL) or similar, a date, the title, the content, keywords, source and content_hash. Any other relevant field should be included as well.
-⬜ [Advanced] Create a function that will store the news in the Supabase database. The news stored should NOT be repeated.
-⬜ [Advanced] Improve the news articles retrieval by avoiding duplicated news. Use the database for this.
+- ⬜ [Advanced] Setup a [Supabase](https://supabase.com/) account.
+- ⬜ [Advanced] Create a database in Supabase with at least these fields: an article identifier (like canonical URL) or similar, a date, the title, the content, keywords, source and content_hash. Any other relevant field should be included as well.
+- ⬜ [Advanced] Create a function that will store the news in the Supabase database. The news stored should NOT be repeated.
+- ⬜ [Advanced] Improve the news articles retrieval by avoiding duplicated news. Use the database for this.
 
 ### Deployment
-⬜ [Advanced] Deploy the app. WILL BE EVALUATED which option we will be using: Supabase Cron, GH Actions cron or AWS Lambda.
+- ⬜ [Advanced] Deploy the app. WILL BE EVALUATED which option we will be using: Supabase Cron, GH Actions cron or AWS Lambda.
 
 ## Contributing
 
