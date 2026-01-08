@@ -14,9 +14,10 @@ This app is a simple project that sends a daily news brief via email. The projec
 - Optional: setting up basic infrastructure for code execution in production
 
 ## Getting started
-#### Clone the repository
+#### Fork and clone the repository
+**For contributors:** Fork the repository on GitHub first, then clone your fork:
 ```bash
-git clone https://github.com/luiseduromp/daily_news_brief.git
+git clone https://github.com/YOUR_USERNAME/daily_news_brief.git
 cd daily_news_brief
 ```
 
